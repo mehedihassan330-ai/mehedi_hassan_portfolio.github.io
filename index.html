@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Md. Mehedi Hassan — Software Developer & AI Enthusiast focused on Python, modern web development, problem solving, and AI-powered workflows."
+  />
+  <title>Md. Mehedi Hassan | Personal Portfolio</title>
+
+  <!-- Optional Google Fonts with clean system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Navbar -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrapper">
+      <!-- Brand -->
+      <a href="#home" class="brand" aria-label="Md. Mehedi Hassan Home">
+        <span class="brand-mark" aria-hidden="true">MH</span>
+        <span class="brand-name">Md. Mehedi Hassan</span>
+      </a>
+
+      <nav class="nav-menu" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to dark mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Software Developer &amp; AI Enthusiast
+          </div>
+
+          <h1 class="hero-title">
+            Building <span class="text-accent">clean, fast</span> &amp; thoughtful digital experiences.
+          </h1>
+
+          <p class="hero-description">
+            Hi, I’m <strong>Md. Mehedi Hassan</strong> — a <strong>Software Developer &amp; AI Enthusiast</strong>
+            passionate about crafting responsive web interfaces, writing practical Python scripts,
+            solving real-world problems, and leveraging modern AI tools to work smarter.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+
+            <!-- Replace href with "assets/Md_Mehedi_Hassan_CV.pdf" and remove data-placeholder when your PDF is ready -->
+            <a
+              href="#contact"
+              class="btn btn-secondary"
+              id="download-cv-btn"
+              data-placeholder="true"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <div class="hero-meta" aria-label="Quick highlights">
+            <div class="meta-item">
+              <span class="meta-value">3+</span>
+              <span class="meta-label">Featured Projects</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-value">4 Core</span>
+              <span class="meta-label">Skill Domains</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-value">100%</span>
+              <span class="meta-label">Vanilla Web Stack</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Photo Frame -->
+        <div class="hero-visual reveal">
+          <div class="profile-stage">
+            <div class="profile-frame-backdrop" aria-hidden="true"></div>
+            <figure class="profile-frame">
+              <div class="profile-placeholder">
+                <img
+                  src="profile.jpg"
+                  alt="Md. Mehedi Hassan — Software Developer &amp; AI Enthusiast"
+                  class="profile-photo"
+                />
+              </div>
+
+              <figcaption class="profile-caption">
+                <span class="caption-role">Software Developer &amp; AI Enthusiast</span>
+                <span class="caption-location">Remote &amp; On-site</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Turning ideas into reliable software</h2>
+          <p class="section-subtitle">
+            I value clarity, performance, and maintainable code in every project I build.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am an enthusiastic developer who enjoys bridging practical engineering with clean
+              visual design. Whether I am crafting a responsive user interface from scratch using
+              HTML, CSS, and JavaScript, or automating repetitive tasks in Python, my goal is
+              always to build solutions that feel effortless to use.
+            </p>
+            <p>
+              Alongside core programming fundamentals, I actively explore modern AI tools and
+              structured problem-solving workflows to accelerate prototyping, improve code quality,
+              and stay sharp in a fast-moving tech landscape.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <article class="highlight-card">
+              <span class="highlight-label">Primary Focus</span>
+              <h3 class="highlight-title">Web &amp; Python Engineering</h3>
+              <p>Semantic front-end interfaces paired with clean, scriptable backend logic.</p>
+            </article>
+            <article class="highlight-card">
+              <span class="highlight-label">Approach</span>
+              <h3 class="highlight-title">Simple &amp; Scalable</h3>
+              <p>Minimal dependencies, readable code, and mobile-first responsive layouts.</p>
+            </article>
+            <article class="highlight-card">
+              <span class="highlight-label">Mindset</span>
+              <h3 class="highlight-title">Continuous Learning</h3>
+              <p>Sharpening algorithmic thinking and adopting useful AI-assisted workflows.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Skills</span>
+          <h2 class="section-title">Tools &amp; capabilities I work with</h2>
+          <p class="section-subtitle">
+            A balanced foundation across programming, web standards, analytical thinking, and AI productivity.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill 1: Python -->
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="skill-title">Python</h3>
+            <p class="skill-description">
+              Writing clean scripts for task automation, data parsing, CLI tools, and backend fundamentals.
+            </p>
+            <ul class="tag-list" aria-label="Python related skills">
+              <li class="tag">Automation</li>
+              <li class="tag">Scripting</li>
+              <li class="tag">CSV &amp; JSON</li>
+              <li class="tag">CLI Tools</li>
+            </ul>
+          </article>
+
+          <!-- Skill 2: Web Development -->
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="skill-title">Web Development</h3>
+            <p class="skill-description">
+              Building accessible, responsive, and fast websites using semantic HTML, modern CSS, and Vanilla JS.
+            </p>
+            <ul class="tag-list" aria-label="Web development related skills">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS Grid &amp; Flex</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">Responsive UI</li>
+            </ul>
+          </article>
+
+          <!-- Skill 3: Problem Solving -->
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+              </svg>
+            </div>
+            <h3 class="skill-title">Problem Solving</h3>
+            <p class="skill-description">
+              Breaking down complex requirements into clear steps, debugging systematically, and optimizing logic.
+            </p>
+            <ul class="tag-list" aria-label="Problem solving related skills">
+              <li class="tag">Algorithms</li>
+              <li class="tag">Data Structures</li>
+              <li class="tag">Debugging</li>
+              <li class="tag">Git &amp; GitHub</li>
+            </ul>
+          </article>
+
+          <!-- Skill 4: AI Tools -->
+          <article class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+              </svg>
+            </div>
+            <h3 class="skill-title">AI Tools</h3>
+            <p class="skill-description">
+              Using AI assistants effectively for research, prompt design, rapid prototyping, and workflow acceleration.
+            </p>
+            <ul class="tag-list" aria-label="AI tools related skills">
+              <li class="tag">Prompt Design</li>
+              <li class="tag">Workflow Automation</li>
+              <li class="tag">Prototyping</li>
+              <li class="tag">LLM APIs</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Projects</span>
+          <h2 class="section-title">Selected work &amp; experiments</h2>
+          <p class="section-subtitle">
+            A showcase of practical projects demonstrating clean architecture, UI craft, and problem solving.
+          </p>
+        </div>
+
+        <div class="project-filters reveal" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">
+            All <span class="filter-count" aria-hidden="true">3</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">
+            Web <span class="filter-count" aria-hidden="true">2</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="python-ai" aria-pressed="false">
+            Python/AI <span class="filter-count" aria-hidden="true">2</span>
+          </button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-thumb thumb-indigo" aria-hidden="true">
+              <svg viewBox="0 0 360 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="28" y="24" width="304" height="152" rx="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.28" />
+                <rect x="44" y="42" width="120" height="12" rx="6" fill="currentColor" fill-opacity="0.45" />
+                <rect x="268" y="42" width="48" height="12" rx="6" fill="currentColor" fill-opacity="0.28" />
+                <rect x="44" y="72" width="272" height="24" rx="6" fill="currentColor" fill-opacity="0.16" />
+                <circle cx="58" cy="84" r="5" fill="currentColor" fill-opacity="0.55" />
+                <rect x="72" y="80" width="140" height="8" rx="4" fill="currentColor" fill-opacity="0.35" />
+                <rect x="44" y="106" width="272" height="24" rx="6" fill="currentColor" fill-opacity="0.16" />
+                <circle cx="58" cy="118" r="5" fill="currentColor" fill-opacity="0.55" />
+                <rect x="72" y="114" width="180" height="8" rx="4" fill="currentColor" fill-opacity="0.35" />
+                <rect x="44" y="140" width="272" height="24" rx="6" fill="currentColor" fill-opacity="0.16" />
+                <circle cx="58" cy="152" r="5" stroke="currentColor" stroke-opacity="0.55" stroke-width="2" />
+                <rect x="72" y="148" width="116" height="8" rx="4" fill="currentColor" fill-opacity="0.3" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">TaskFlow — Smart Task Manager</h3>
+              <p class="project-description">
+                A distraction-free productivity app with priority filters, dark mode support,
+                keyboard shortcuts, and persistent local storage.
+              </p>
+
+              <ul class="tag-list" aria-label="TaskFlow technologies">
+                <li class="tag">HTML5</li>
+                <li class="tag">CSS Grid</li>
+                <li class="tag">Vanilla JS</li>
+              </ul>
+
+              <div class="project-links">
+                <a href="https://example.com" class="btn btn-sm btn-primary" data-placeholder="true" data-demo="TaskFlow">
+                  <span>Live Demo</span>
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <a href="https://github.com" class="btn btn-sm btn-secondary" data-placeholder="true" data-demo="TaskFlow GitHub">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="python-ai">
+            <div class="project-thumb thumb-teal" aria-hidden="true">
+              <svg viewBox="0 0 360 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="28" y="24" width="304" height="152" rx="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.28" />
+                <circle cx="50" cy="44" r="4" fill="currentColor" fill-opacity="0.5" />
+                <circle cx="64" cy="44" r="4" fill="currentColor" fill-opacity="0.35" />
+                <circle cx="78" cy="44" r="4" fill="currentColor" fill-opacity="0.2" />
+                <line x1="28" y1="60" x2="332" y2="60" stroke="currentColor" stroke-opacity="0.2" />
+                <rect x="46" y="76" width="136" height="8" rx="4" fill="currentColor" fill-opacity="0.4" />
+                <rect x="46" y="96" width="210" height="8" rx="4" fill="currentColor" fill-opacity="0.24" />
+                <rect x="46" y="132" width="34" height="28" rx="4" fill="currentColor" fill-opacity="0.32" />
+                <rect x="92" y="116" width="34" height="44" rx="4" fill="currentColor" fill-opacity="0.48" />
+                <rect x="138" y="124" width="34" height="36" rx="4" fill="currentColor" fill-opacity="0.38" />
+                <rect x="184" y="106" width="34" height="54" rx="4" fill="currentColor" fill-opacity="0.58" />
+                <rect x="230" y="120" width="34" height="40" rx="4" fill="currentColor" fill-opacity="0.42" />
+                <rect x="276" y="96" width="34" height="64" rx="4" fill="currentColor" fill-opacity="0.65" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">PyPulse — Automated Data Reporter</h3>
+              <p class="project-description">
+                A lightweight Python CLI utility that parses CSV log files, flags anomalies,
+                and outputs structured summary reports in seconds.
+              </p>
+
+              <ul class="tag-list" aria-label="PyPulse technologies">
+                <li class="tag">Python</li>
+                <li class="tag">CLI</li>
+                <li class="tag">Automation</li>
+              </ul>
+
+              <div class="project-links">
+                <a href="https://example.com" class="btn btn-sm btn-primary" data-placeholder="true" data-demo="PyPulse">
+                  <span>Live Demo</span>
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <a href="https://github.com" class="btn btn-sm btn-secondary" data-placeholder="true" data-demo="PyPulse GitHub">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="web python-ai">
+            <div class="project-thumb thumb-amber" aria-hidden="true">
+              <svg viewBox="0 0 360 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="28" y="24" width="304" height="152" rx="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.28" />
+                <rect x="46" y="42" width="124" height="116" rx="8" fill="currentColor" fill-opacity="0.16" />
+                <rect x="60" y="58" width="76" height="8" rx="4" fill="currentColor" fill-opacity="0.45" />
+                <rect x="60" y="76" width="96" height="6" rx="3" fill="currentColor" fill-opacity="0.26" />
+                <rect x="60" y="90" width="82" height="6" rx="3" fill="currentColor" fill-opacity="0.26" />
+                <rect x="60" y="118" width="60" height="22" rx="11" fill="currentColor" fill-opacity="0.38" />
+                <rect x="184" y="42" width="130" height="52" rx="8" fill="currentColor" fill-opacity="0.2" />
+                <rect x="198" y="56" width="84" height="7" rx="3.5" fill="currentColor" fill-opacity="0.45" />
+                <rect x="198" y="71" width="102" height="6" rx="3" fill="currentColor" fill-opacity="0.28" />
+                <rect x="184" y="106" width="130" height="52" rx="8" fill="currentColor" fill-opacity="0.2" />
+                <rect x="198" y="120" width="68" height="7" rx="3.5" fill="currentColor" fill-opacity="0.45" />
+                <rect x="198" y="135" width="94" height="6" rx="3" fill="currentColor" fill-opacity="0.28" />
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">PromptCraft — AI Workflow Hub</h3>
+              <p class="project-description">
+                A responsive prompt library for organizing, tagging, and copying reusable AI
+                templates with instant live search and zero dependencies.
+              </p>
+
+              <ul class="tag-list" aria-label="PromptCraft technologies">
+                <li class="tag">JavaScript</li>
+                <li class="tag">AI Tools</li>
+                <li class="tag">Responsive UI</li>
+              </ul>
+
+              <div class="project-links">
+                <a href="https://example.com" class="btn btn-sm btn-primary" data-placeholder="true" data-demo="PromptCraft">
+                  <span>Live Demo</span>
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <a href="https://github.com" class="btn btn-sm btn-secondary" data-placeholder="true" data-demo="PromptCraft GitHub">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Let’s build something together</h2>
+          <p class="section-subtitle">
+            Have a question, project idea, or collaboration in mind? Drop a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info & Social Links -->
+          <div class="contact-info reveal">
+            <p class="contact-lead">
+              I’m always happy to connect with fellow developers, recruiters, and teams working
+              on thoughtful software. Reach out via the form or any of the platforms below.
+            </p>
+
+            <div class="contact-direct">
+              <div class="direct-item">
+                <span class="direct-label">Email</span>
+                <a href="mailto:mehedi.hassan@example.com" class="direct-link">mehedi.hassan@example.com</a>
+              </div>
+              <div class="direct-item">
+                <span class="direct-label">Location</span>
+                <span class="direct-text">Available Worldwide (Remote)</span>
+              </div>
+            </div>
+
+            <div class="social-links" aria-label="Social media profiles">
+              <a href="https://github.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a href="https://linkedin.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+
+              <a href="https://x.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter) profile">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+                <span>X / Twitter</span>
+              </a>
+
+              <a href="mailto:mehedi.hassan@example.com" class="social-link" aria-label="Send an email">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                placeholder="Your full name"
+                autocomplete="name"
+                required
+              />
+              <p class="form-error" id="name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <p class="form-error" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                class="form-input form-textarea"
+                placeholder="Tell me a bit about your project or question..."
+                required
+              ></textarea>
+              <p class="form-error" id="message-error" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-wrapper">
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Md. Mehedi Hassan. Built with clean HTML, CSS &amp; Vanilla JS.</p>
+      <a href="#top" class="back-to-top" aria-label="Back to top">
+        <span>Back to top</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Toast notification for placeholder links (CV / Demo) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
